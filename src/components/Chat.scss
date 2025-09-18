@@ -1,0 +1,126 @@
+.chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  height: calc(100vh - 100px);
+}
+
+.chat--loading {
+  justify-content: center;
+  align-items: center;
+}
+
+.chat__loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  color: var(--color-gray-600);
+  
+  p {
+    font-size: 1.125rem;
+  }
+}
+
+.chat__messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+}
+
+.chat__welcome {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: var(--space-8);
+}
+
+.chat__welcome-icon {
+  width: 80px;
+  height: 80px;
+  background-color: var(--color-primary);
+  border-radius: var(--border-radius-xl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-6);
+  
+  svg {
+    color: var(--color-white);
+  }
+}
+
+.chat__welcome h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin-bottom: var(--space-4);
+}
+
+.chat__welcome p {
+  font-size: 1.125rem;
+  color: var(--color-gray-600);
+  margin-bottom: var(--space-8);
+  line-height: 1.6;
+}
+
+.chat__suggestions {
+  background-color: var(--color-gray-100);
+  padding: var(--space-6);
+  border-radius: var(--border-radius-lg);
+  text-align: left;
+  
+  p {
+    font-weight: 600;
+    color: var(--color-gray-800);
+    margin-bottom: var(--space-3);
+    font-size: 1rem;
+  }
+  
+  ul {
+    list-style: none;
+    
+    li {
+      padding: var(--space-2) 0;
+      color: var(--color-gray-600);
+      font-style: italic;
+      
+      &:before {
+        content: "💡 ";
+        margin-right: var(--space-2);
+      }
+    }
+  }
+}
+
+.chat__loading-message {
+  margin-bottom: var(--space-4);
+}
+
+@media (max-width: 768px) {
+  .chat__messages {
+    padding: var(--space-4);
+  }
+  
+  .chat__welcome {
+    padding: var(--space-4);
+  }
+  
+  .chat__welcome h2 {
+    font-size: 1.5rem;
+  }
+  
+  .chat__welcome p {
+    font-size: 1rem;
+  }
+}
